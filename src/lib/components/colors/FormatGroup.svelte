@@ -29,12 +29,13 @@
   <div class="format-group-heading">
     <h2 class="label section-heading">{formatGroup.name}</h2>
     {#if !isInGamut}
-      <span data-color-info="warning"
-        >Selected color is <ExternalLink
+      <span data-color-info="warning">
+        Selected color is <ExternalLink
           href="https://www.w3.org/TR/css-color-4/#out-of-gamut"
-          >outside the {formatGroup.gamutName} gamut.</ExternalLink
-        ></span
-      >
+        >
+          outside the {formatGroup.gamutName} gamut.
+        </ExternalLink>
+      </span>
     {/if}
   </div>
   {#each formatGroup.formats as format (format)}

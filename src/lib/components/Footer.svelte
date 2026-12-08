@@ -10,16 +10,18 @@
 <footer data-layout="footer">
   <span>
     &copy; {start}{year > start ? `–${year}` : ''} OddBird. Built with <ExternalLink
-      href="https://colorjs.io/">Color.js</ExternalLink
-    >.
+      href="https://colorjs.io/"
+    >
+      Color.js
+    </ExternalLink>.
   </span>
   <ul data-nav="social" data-list="inline">
     {#each SOCIAL_LINKS as { name, icon, href } (icon)}
       <li>
         <ExternalLink {href} showNewTabIcon={false} title={name}>
           <Icon name={icon} />
-          <span class="sr-only">{name}</span></ExternalLink
-        >
+          <span class="sr-only">{name}</span>
+        </ExternalLink>
       </li>
     {/each}
   </ul>
